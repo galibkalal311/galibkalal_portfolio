@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise technology dashboard</title>
+  <desc id="desc">Illustration of applications, APIs, SQL Server, analytics, and server infrastructure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071428"/>
+      <stop offset="1" stop-color="#12284d"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#6aa8ff"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="28" fill="url(#bg)"/>
+  <rect x="36" y="36" width="888" height="468" rx="22" fill="#0b1c38" stroke="#6aa8ff33"/>
+  <circle cx="64" cy="68" r="6" fill="#ff6b7a"/>
+  <circle cx="84" cy="68" r="6" fill="#93c5fd"/>
+  <circle cx="104" cy="68" r="6" fill="#4ade80"/>
+  <text x="140" y="74" fill="#9eb2d0" font-family="Segoe UI, sans-serif" font-size="16">Command Center</text>
+  <rect x="72" y="110" width="240" height="110" rx="16" fill="#12284d" stroke="#3b82f633"/>
+  <text x="92" y="148" fill="#9eb2d0" font-size="13" font-family="Segoe UI, sans-serif">SQL Server</text>
+  <text x="92" y="180" fill="#6aa8ff" font-size="26" font-family="Segoe UI, sans-serif" font-weight="700">Healthy</text>
+  <rect x="336" y="110" width="240" height="110" rx="16" fill="#12284d" stroke="#1d4ed833"/>
+  <text x="356" y="148" fill="#9eb2d0" font-size="13" font-family="Segoe UI, sans-serif">Power BI</text>
+  <text x="356" y="180" fill="#3b82f6" font-size="26" font-family="Segoe UI, sans-serif" font-weight="700">Online</text>
+  <rect x="600" y="110" width="252" height="110" rx="16" fill="#12284d" stroke="#93c5fd33"/>
+  <text x="620" y="148" fill="#9eb2d0" font-size="13" font-family="Segoe UI, sans-serif">Windows Server / IIS</text>
+  <text x="620" y="180" fill="#ffffff" font-size="26" font-family="Segoe UI, sans-serif" font-weight="700">Ready</text>
+  <path d="M120 320 C 240 250, 360 250, 480 320 S 720 390, 840 320" fill="none" stroke="url(#line)" stroke-width="3"/>
+  <circle cx="180" cy="390" r="38" fill="#12284d" stroke="#6aa8ff"/>
+  <circle cx="360" cy="390" r="38" fill="#12284d" stroke="#3b82f6"/>
+  <circle cx="540" cy="390" r="38" fill="#12284d" stroke="#1d4ed8"/>
+  <circle cx="720" cy="390" r="38" fill="#12284d" stroke="#93c5fd"/>
+  <text x="156" y="448" fill="#9eb2d0" font-size="12" font-family="Segoe UI, sans-serif">Apps</text>
+  <text x="342" y="448" fill="#9eb2d0" font-size="12" font-family="Segoe UI, sans-serif">APIs</text>
+  <text x="512" y="448" fill="#9eb2d0" font-size="12" font-family="Segoe UI, sans-serif">SQL / ETL</text>
+  <text x="698" y="448" fill="#9eb2d0" font-size="12" font-family="Segoe UI, sans-serif">BI / SSRS</text>
+</svg>

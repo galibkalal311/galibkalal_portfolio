@@ -1,0 +1,6 @@
+Replace this file with your resume PDF and name it:
+
+  Aftab_Maner_Resume.pdf
+
+Then the "Download Resume" buttons on the site will serve that file.
+Keep this folder path: assets/resume/Aftab_Maner_Resume.pdf

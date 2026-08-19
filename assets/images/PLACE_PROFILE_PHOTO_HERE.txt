@@ -1,0 +1,9 @@
+Replace this file with your portrait and name it:
+
+  profile.jpg
+
+Recommended: a square professional headshot, at least 600x600 pixels.
+
+Keep this path: assets/images/profile.jpg
+
+Until that file exists, the site shows an AM initials avatar.

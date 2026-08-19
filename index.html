@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071428">
+  <meta name="description" content="Galib Kalal — Solution Architect specializing in SQL Server, Business Intelligence, Power BI, integration services, and server infrastructure.">
+  <meta name="author" content="Galib Kalal">
+  <title>Galib Kalal | Solution Architect · SQL Server · Business Intelligence</title>
+  <meta property="og:title" content="Galib Kalal | Solution Architect">
+  <meta property="og:description" content="Solution architecture, SQL Server, Business Intelligence, Power BI, integration, and infrastructure.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("am-theme");
+      var theme = saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "light" ? "#ffffff" : "#071428");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============================================================
+       EDIT: Navigation labels, resume path, and social URLs
+       ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Galib Kalal home">
+        <span class="logo-mark" aria-hidden="true">GK</span>
+        <span class="logo-text">
+          <strong>Galib Kalal</strong>
+          <small>Solution Architect</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M17.5 14.2A7.5 7.5 0 0 1 9.8 6.5 7.6 7.6 0 1 0 17.5 14.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+        </button>
+        <a class="btn btn-sm btn-primary header-cta" href="assets/resume/Aftab_Maner_Resume.pdf" download>Download Resume</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO — EDIT: name, headline, subheadline, badges, CTAs
+         ============================================================ -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <!-- EDIT: Replace assets/images/profile.jpg with your real portrait.
+               Until then the AM initials fallback is shown. -->
+          <figure class="profile-photo profile-photo-hero">
+            <div class="profile-inner">
+              <span class="profile-fallback" aria-hidden="true">GK</span>
+              <img src="assets/images/profile.jpg" alt="Galib Kalal" width="168" height="168">
+            </div>
+          </figure>
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for architecture &amp; data engagements
+          </p>
+          <h1>
+            <span class="hero-name">Galib Kalal</span>
+            <span class="hero-role" aria-live="polite">
+              <span id="typed-text">Solution Architect</span><span class="caret" aria-hidden="true"></span>
+            </span>
+          </h1>
+          <p class="hero-lead">
+            Technology professional with 5+ years of experience delivering scalable solutions, business intelligence platforms, database systems, integrations, technical support, and server infrastructure.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experience">View My Experience</a>
+            <a class="btn btn-outline" href="assets/resume/Aftab_Maner_Resume.pdf" download>Download Resume</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+          <ul class="hero-badges">
+            <li>5+ Years Experience</li>
+            <li>Solution Architecture</li>
+            <li>SQL Server</li>
+            <li>Power BI</li>
+            <li>Business Intelligence</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="dash-shell">
+            <div class="dash-top">
+              <span class="dash-dots"><i></i><i></i><i></i></span>
+              <span class="dash-title">Enterprise Command View</span>
+              <span class="dash-live">LIVE</span>
+            </div>
+            <div class="dash-body">
+              <div class="metric-row">
+                <article class="metric-card">
+                  <small>SQL Server</small>
+                  <strong>Healthy</strong>
+                  <span class="spark spark-a"></span>
+                </article>
+                <article class="metric-card">
+                  <small>ETL / SSIS</small>
+                  <strong>Running</strong>
+                  <span class="spark spark-b"></span>
+                </article>
+                <article class="metric-card">
+                  <small>Power BI</small>
+                  <strong>Online</strong>
+                  <span class="spark spark-c"></span>
+                </article>
+              </div>
+              <div class="dash-main">
+                <div class="orbit">
+                  <div class="orbit-core">
+                    <span>Architecture</span>
+                  </div>
+                  <span class="orbit-node n1">Apps</span>
+                  <span class="orbit-node n2">APIs</span>
+                  <span class="orbit-node n3">SQL</span>
+                  <span class="orbit-node n4">BI</span>
+                  <span class="orbit-node n5">IIS</span>
+                  <span class="orbit-node n6">SSIS</span>
+                </div>
+                <div class="stack-panel">
+                  <p>Integration Layer</p>
+                  <ul>
+                    <li><span></span> REST APIs</li>
+                    <li><span></span> Data Pipelines</li>
+                    <li><span></span> Reporting Services</li>
+                    <li><span></span> Windows Server</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="float-chip chip-1">
+            <img src="assets/icons/icon-database.svg" alt=""> SQL Server
+          </div>
+          <div class="float-chip chip-2">
+            <img src="assets/icons/icon-analytics.svg" alt=""> Power BI
+          </div>
+          <div class="float-chip chip-3">
+            <img src="assets/icons/icon-server.svg" alt=""> Windows Server
+          </div>
+          <div class="float-chip chip-4">
+            <img src="assets/icons/icon-integration.svg" alt=""> Integration
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT — EDIT: bio copy and highlight cards
+         ============================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-intro reveal">
+          <!-- EDIT: Same file as the hero — assets/images/profile.jpg -->
+          <figure class="profile-photo profile-photo-about">
+            <div class="profile-inner">
+              <span class="profile-fallback" aria-hidden="true">AM</span>
+              <img src="assets/images/profile.jpg" alt="Galib Kalal" width="132" height="132">
+            </div>
+          </figure>
+          <header class="section-head">
+            <p class="section-kicker">01 — Profile</p>
+            <h2>About Me</h2>
+            <p class="section-lead">
+              Experienced technology professional specializing in solution architecture, SQL Server development, Business Intelligence, Power BI, SSIS, SSRS, integration services, technical support, and server infrastructure. Skilled in designing reliable systems, developing data-driven solutions, supporting enterprise applications, and configuring production environments.
+            </p>
+          </header>
+        </div>
+
+        <div class="highlight-grid">
+          <article class="glass-card highlight-card reveal">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>5+ Years</h3>
+            <p>Professional IT experience</p>
+          </article>
+          <article class="glass-card highlight-card reveal">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 18V8l8-4 8 4v10l-8 4-8-4Z" stroke="currentColor" stroke-width="1.6"/><path d="M12 12v10M4 8l8 4 8-4" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Solution Architecture</h3>
+            <p>Designing scalable and reliable solutions</p>
+          </article>
+          <article class="glass-card highlight-card reveal">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9M9 19V5M14 19v-7M19 19V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Business Intelligence</h3>
+            <p>Data integration, reporting and analytics</p>
+          </article>
+          <article class="glass-card highlight-card reveal">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="5" rx="1.4" stroke="currentColor" stroke-width="1.6"/><rect x="4" y="12" width="16" height="5" rx="1.4" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Infrastructure</h3>
+            <p>Server installation, setup and configuration</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE — EDIT each article: role, company, dates,
+         responsibilities, achievements, technologies
+         Do not invent metrics. Replace placeholders before publishing.
+         ============================================================ -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">02 — Career</p>
+          <h2>Professional Experience</h2>
+          <p class="section-lead">An interactive view of roles spanning architecture, data platforms, integration, support, and infrastructure.</p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-meta">
+              <span class="role-tag">Current</span>
+              <time datetime="2021">[Start Date] – Present</time>
+            </div>
+            <h3>Solution Architect</h3>
+            <p class="company">[Company Name]</p>
+            <p class="item-intro">Own end-to-end solution design across applications, data platforms, and integrations — translating business needs into reliable technical architectures.</p>
+            <h4>Responsibilities</h4>
+            <ul>
+              <li>Design scalable application, data, and integration architectures.</li>
+              <li>Translate business requirements into technical specifications and delivery plans.</li>
+              <li>Guide SQL Server, BI, and API design decisions across delivery teams.</li>
+              <li>Document solution patterns, interfaces, and operational runbooks.</li>
+            </ul>
+            <h4>Key achievements</h4>
+            <div class="achieve-grid">
+              <div class="achieve-card">
+                <strong>Unified architecture view</strong>
+                <span>Established a clear application-to-data reference architecture for stakeholders and delivery teams.</span>
+              </div>
+              <div class="achieve-card">
+                <strong>Integration standards</strong>
+                <span>Defined reusable API and ETL patterns that reduced one-off integration work.</span>
+              </div>
+            </div>
+            <ul class="tech-tags">
+              <li>Solution Design</li>
+              <li>SQL Server</li>
+              <li>REST APIs</li>
+              <li>Power BI</li>
+              <li>SSIS</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-meta">
+              <span class="role-tag role-tag-alt">Previous</span>
+              <time datetime="2019">[Start Date] – [End Date]</time>
+            </div>
+            <h3>SQL Server &amp; Business Intelligence Developer</h3>
+            <p class="company">[Company Name]</p>
+            <p class="item-intro">Built and supported database objects, ETL workflows, and reporting surfaces used by operations and leadership.</p>
+            <h4>Responsibilities</h4>
+            <ul>
+              <li>Develop T-SQL, stored procedures, and optimized queries.</li>
+              <li>Design and maintain SSIS packages for reliable ETL movement.</li>
+              <li>Deliver Power BI and SSRS reports for operational and executive audiences.</li>
+              <li>Model data structures that support analytics and downstream integrations.</li>
+            </ul>
+            <h4>Key achievements</h4>
+            <div class="achieve-grid">
+              <div class="achieve-card">
+                <strong>Reporting layer</strong>
+                <span>Delivered trusted dashboards and paginated reports from a governed SQL Server data layer.</span>
+              </div>
+              <div class="achieve-card">
+                <strong>ETL reliability</strong>
+                <span>Stabilized data pipelines with clearer logging, validation, and failure handling.</span>
+              </div>
+            </div>
+            <ul class="tech-tags">
+              <li>T-SQL</li>
+              <li>SSIS</li>
+              <li>SSRS</li>
+              <li>Power BI</li>
+              <li>Data Modeling</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-meta">
+              <span class="role-tag role-tag-alt">Foundation</span>
+              <time datetime="2018">[Start Date] – [End Date]</time>
+            </div>
+            <h3>Technical Support &amp; Infrastructure Engineer</h3>
+            <p class="company">[Company Name]</p>
+            <p class="item-intro">Supported production applications and stood up Windows Server, IIS, and database environments for delivery and operations.</p>
+            <h4>Responsibilities</h4>
+            <ul>
+              <li>Install, configure, and maintain Windows Server, IIS, and SQL Server environments.</li>
+              <li>Diagnose application, database, and integration incidents.</li>
+              <li>Perform root-cause analysis and restore service with documented fixes.</li>
+              <li>Support production deployments and environment readiness checks.</li>
+            </ul>
+            <h4>Key achievements</h4>
+            <div class="achieve-grid">
+              <div class="achieve-card">
+                <strong>Environment readiness</strong>
+                <span>Standardized server setup and configuration steps for consistent application deployments.</span>
+              </div>
+              <div class="achieve-card">
+                <strong>Incident quality</strong>
+                <span>Improved issue analysis with structured troubleshooting and clearer handoff notes.</span>
+              </div>
+            </div>
+            <ul class="tech-tags">
+              <li>Windows Server</li>
+              <li>IIS</li>
+              <li>SQL Server</li>
+              <li>Production Support</li>
+              <li>Troubleshooting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS — EDIT categories and skill badges as needed
+         ============================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">03 — Capabilities</p>
+          <h2>Technical Expertise</h2>
+          <p class="section-lead">A capability map across architecture, data, integration, infrastructure, and support — without inflated percentage scores.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-panel reveal">
+            <header>
+              <h3>Solution Architecture</h3>
+              <span class="signal" aria-hidden="true"></span>
+            </header>
+            <ul class="skill-badges">
+              <li>Solution Design</li>
+              <li>System Architecture</li>
+              <li>API Integration</li>
+              <li>Enterprise Application Architecture</li>
+              <li>Technical Documentation</li>
+            </ul>
+          </article>
+          <article class="glass-card skill-panel reveal">
+            <header>
+              <h3>Database &amp; SQL</h3>
+              <span class="signal" aria-hidden="true"></span>
+            </header>
+            <ul class="skill-badges">
+              <li>Microsoft SQL Server</li>
+              <li>T-SQL</li>
+              <li>Stored Procedures</li>
+              <li>Query Optimization</li>
+              <li>Database Design</li>
+              <li>Performance Tuning</li>
+              <li>Data Modeling</li>
+            </ul>
+          </article>
+          <article class="glass-card skill-panel reveal">
+            <header>
+              <h3>Business Intelligence</h3>
+              <span class="signal" aria-hidden="true"></span>
+            </header>
+            <ul class="skill-badges">
+              <li>Power BI</li>
+              <li>SSIS</li>
+              <li>SSRS</li>
+              <li>ETL</li>
+              <li>Data Warehousing</li>
+              <li>Data Visualization</li>
+              <li>Business Reporting</li>
+            </ul>
+          </article>
+          <article class="glass-card skill-panel reveal">
+            <header>
+              <h3>Integration</h3>
+              <span class="signal" aria-hidden="true"></span>
+            </header>
+            <ul class="skill-badges">
+              <li>API Integration</li>
+              <li>REST APIs</li>
+              <li>Data Integration</li>
+              <li>ETL Pipelines</li>
+              <li>Third-Party System Integration</li>
+            </ul>
+          </article>
+          <article class="glass-card skill-panel reveal">
+            <header>
+              <h3>Server &amp; Infrastructure</h3>
+              <span class="signal" aria-hidden="true"></span>
+            </header>
+            <ul class="skill-badges">
+              <li>Windows Server</li>
+              <li>Server Installation</li>
+              <li>Server Configuration</li>
+              <li>Application Deployment</li>
+              <li>IIS Configuration</li>
+              <li>Database Server Setup</li>
+              <li>Production Environment Setup</li>
+              <li>Troubleshooting</li>
+            </ul>
+          </article>
+          <article class="glass-card skill-panel reveal">
+            <header>
+              <h3>Support</h3>
+              <span class="signal" aria-hidden="true"></span>
+            </header>
+            <ul class="skill-badges">
+              <li>Application Support</li>
+              <li>Production Support</li>
+              <li>Issue Analysis</li>
+              <li>Root Cause Analysis</li>
+              <li>System Monitoring</li>
+              <li>Incident Resolution</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES
+         ============================================================ -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">04 — Engagement</p>
+          <h2>What I Do</h2>
+          <p class="section-lead">Hands-on consulting across architecture, data platforms, integrations, and production environments.</p>
+        </header>
+        <div class="services-grid">
+          <article class="glass-card service-card reveal">
+            <span class="service-index">01</span>
+            <h3>Solution Architecture</h3>
+            <p>Design scalable, secure and maintainable application and integration architectures.</p>
+          </article>
+          <article class="glass-card service-card reveal">
+            <span class="service-index">02</span>
+            <h3>SQL Server Development</h3>
+            <p>Develop optimized queries, stored procedures, database structures and data solutions.</p>
+          </article>
+          <article class="glass-card service-card reveal">
+            <span class="service-index">03</span>
+            <h3>Business Intelligence</h3>
+            <p>Build data-driven reporting and analytics solutions using Power BI, SSIS and SSRS.</p>
+          </article>
+          <article class="glass-card service-card reveal">
+            <span class="service-index">04</span>
+            <h3>Data Integration</h3>
+            <p>Design ETL workflows and integrate data between enterprise systems.</p>
+          </article>
+          <article class="glass-card service-card reveal">
+            <span class="service-index">05</span>
+            <h3>Server Setup &amp; Configuration</h3>
+            <p>Install, configure and deploy application, database and web server environments.</p>
+          </article>
+          <article class="glass-card service-card reveal">
+            <span class="service-index">06</span>
+            <h3>Technical Support</h3>
+            <p>Troubleshoot application, database, integration and production environment issues.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS — Placeholder cards only. Replace with real work.
+         Do not add client names or confidential details.
+         ============================================================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">05 — Selected Work</p>
+          <h2>Featured Projects</h2>
+          <p class="section-lead">Representative solution patterns. Replace each card with a real, non-confidential project before publishing.</p>
+        </header>
+
+        <div class="filter-bar reveal" role="toolbar" aria-label="Filter projects">
+          <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="enterprise">Enterprise Applications</button>
+          <button class="filter-btn" type="button" data-filter="bi">Business Intelligence</button>
+          <button class="filter-btn" type="button" data-filter="sql">SQL Server Solutions</button>
+          <button class="filter-btn" type="button" data-filter="integration">Data Integration</button>
+          <button class="filter-btn" type="button" data-filter="infra">Server Infrastructure</button>
+          <button class="filter-btn" type="button" data-filter="api">API Integration</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="glass-card project-card reveal" data-category="enterprise">
+            <div class="project-thumb" role="img" aria-label="Enterprise application project visual"></div>
+            <p class="project-cat">Enterprise Applications</p>
+            <h3>[Project Name] Application Modernization</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>Legacy application processes were fragmented across teams, making changes slow and support-heavy.</dd></div>
+              <div><dt>Solution</dt><dd>Defined a layered architecture, clearer service boundaries, and a documented integration approach.</dd></div>
+              <div><dt>Key contribution</dt><dd>Owned solution design, technical documentation, and alignment between application and data layers.</dd></div>
+            </dl>
+            <ul class="tech-tags">
+              <li>Architecture</li>
+              <li>SQL Server</li>
+              <li>REST APIs</li>
+              <li>IIS</li>
+            </ul>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="bi">
+            <div class="project-thumb" role="img" aria-label="Business intelligence project visual"></div>
+            <p class="project-cat">Business Intelligence</p>
+            <h3>[Project Name] Executive Reporting Platform</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>Leadership needed a consistent view of operational data instead of disconnected spreadsheets.</dd></div>
+              <div><dt>Solution</dt><dd>Designed a reporting model fed by SQL Server and surfaced through Power BI and SSRS.</dd></div>
+              <div><dt>Key contribution</dt><dd>Built the semantic model, visuals, and refresh process so reports stayed current and trustworthy.</dd></div>
+            </dl>
+            <ul class="tech-tags">
+              <li>Power BI</li>
+              <li>SSRS</li>
+              <li>SQL Server</li>
+              <li>Data Modeling</li>
+            </ul>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="sql">
+            <div class="project-thumb" role="img" aria-label="SQL Server project visual"></div>
+            <p class="project-cat">SQL Server Solutions</p>
+            <h3>[Project Name] Database Performance &amp; Design</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>Critical queries and procedures were difficult to maintain and did not scale cleanly with usage.</dd></div>
+              <div><dt>Solution</dt><dd>Refined schema design, indexing strategy, and stored-procedure patterns for clearer, faster data access.</dd></div>
+              <div><dt>Key contribution</dt><dd>Delivered optimized T-SQL, documentation, and a maintainable data layer for the application team.</dd></div>
+            </dl>
+            <ul class="tech-tags">
+              <li>T-SQL</li>
+              <li>Query Optimization</li>
+              <li>Database Design</li>
+              <li>Performance Tuning</li>
+            </ul>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="integration">
+            <div class="project-thumb" role="img" aria-label="Data integration project visual"></div>
+            <p class="project-cat">Data Integration</p>
+            <h3>[Project Name] ETL &amp; Data Movement</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>Source systems delivered data in inconsistent formats, delaying reporting and downstream processing.</dd></div>
+              <div><dt>Solution</dt><dd>Designed SSIS-based ETL with validation, logging, and staged loads into a reporting-friendly store.</dd></div>
+              <div><dt>Key contribution</dt><dd>Owned package design, error handling, and handover notes for operations.</dd></div>
+            </dl>
+            <ul class="tech-tags">
+              <li>SSIS</li>
+              <li>ETL</li>
+              <li>SQL Server</li>
+              <li>Data Warehouse</li>
+            </ul>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="infra">
+            <div class="project-thumb" role="img" aria-label="Server infrastructure project visual"></div>
+            <p class="project-cat">Server Infrastructure</p>
+            <h3>[Project Name] Environment Build-out</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>Application, web, and database environments were assembled inconsistently across stages.</dd></div>
+              <div><dt>Solution</dt><dd>Installed and configured Windows Server, IIS, and SQL Server with a repeatable setup checklist.</dd></div>
+              <div><dt>Key contribution</dt><dd>Delivered production-ready environments and configuration documentation for the support team.</dd></div>
+            </dl>
+            <ul class="tech-tags">
+              <li>Windows Server</li>
+              <li>IIS</li>
+              <li>SQL Server Setup</li>
+              <li>Deployment</li>
+            </ul>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="api">
+            <div class="project-thumb" role="img" aria-label="API integration project visual"></div>
+            <p class="project-cat">API Integration</p>
+            <h3>[Project Name] System Integration Layer</h3>
+            <dl>
+              <div><dt>Problem</dt><dd>A third-party platform needed to exchange data with internal applications without brittle point-to-point links.</dd></div>
+              <div><dt>Solution</dt><dd>Introduced a REST-based integration approach with mapping, logging, and SQL persistence.</dd></div>
+              <div><dt>Key contribution</dt><dd>Specified interfaces, data contracts, and operational checks for reliable exchange.</dd></div>
+            </dl>
+            <ul class="tech-tags">
+              <li>REST APIs</li>
+              <li>Integration</li>
+              <li>SQL Server</li>
+              <li>Logging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ARCHITECTURE DIAGRAM
+         ============================================================ -->
+    <section class="section section-alt" id="architecture">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">06 — Reference Architecture</p>
+          <h2>Architecture &amp; Technology</h2>
+          <p class="section-lead">How applications, APIs, SQL Server, ETL, Power BI, reporting services, and server infrastructure can work together. Select a node to inspect the flow.</p>
+        </header>
+
+        <div class="arch-wrap glass-card reveal">
+          <div class="arch-legend">
+            <span><i class="lg-app"></i> Presentation &amp; apps</span>
+            <span><i class="lg-int"></i> Integration</span>
+            <span><i class="lg-data"></i> Data platform</span>
+            <span><i class="lg-infra"></i> Infrastructure</span>
+          </div>
+
+          <div class="arch-canvas" id="arch-canvas">
+            <svg class="arch-lines" viewBox="0 0 1100 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <defs>
+                <linearGradient id="flow" x1="0" x2="1">
+                  <stop offset="0" stop-color="#6aa8ff"/>
+                  <stop offset="1" stop-color="#1d4ed8"/>
+                </linearGradient>
+              </defs>
+              <path class="flow-line" d="M160 90 C 280 90, 280 90, 390 200"/>
+              <path class="flow-line" d="M550 90 C 480 90, 430 140, 390 200"/>
+              <path class="flow-line" d="M390 260 C 390 320, 390 320, 250 390"/>
+              <path class="flow-line" d="M390 260 C 520 330, 620 330, 710 250"/>
+              <path class="flow-line" d="M710 310 C 710 360, 620 390, 550 390"/>
+              <path class="flow-line" d="M710 310 C 800 360, 860 360, 930 250"/>
+              <path class="flow-line" d="M930 310 C 930 370, 820 390, 710 390"/>
+              <path class="flow-line" d="M160 430 C 300 430, 300 430, 390 260"/>
+              <path class="flow-line" d="M930 90 C 930 140, 820 200, 710 230"/>
+            </svg>
+
+            <button class="arch-node node-apps" type="button" data-node="apps">Applications</button>
+            <button class="arch-node node-api" type="button" data-node="api">REST APIs</button>
+            <button class="arch-node node-iis" type="button" data-node="iis">IIS</button>
+            <button class="arch-node node-int" type="button" data-node="int">Integration Layer</button>
+            <button class="arch-node node-sql" type="button" data-node="sql">SQL Server</button>
+            <button class="arch-node node-ssis" type="button" data-node="ssis">SSIS</button>
+            <button class="arch-node node-dw" type="button" data-node="dw">Data Warehouse</button>
+            <button class="arch-node node-pbi" type="button" data-node="pbi">Power BI</button>
+            <button class="arch-node node-ssrs" type="button" data-node="ssrs">SSRS</button>
+            <button class="arch-node node-win" type="button" data-node="win">Windows Server</button>
+          </div>
+
+          <aside class="arch-detail" id="arch-detail">
+            <p class="arch-detail-kicker">Selected component</p>
+            <h3 id="arch-title">Applications</h3>
+            <p id="arch-copy">Line-of-business and internal applications consume services, persist data, and surface insights to users.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CERTIFICATIONS — Do not invent credentials.
+         Replace placeholder cards with real certifications only.
+         Duplicate .cert-card to add more. Remove unused cards.
+         ============================================================ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">07 — Credentials</p>
+          <h2>Certifications &amp; Learning</h2>
+          <p class="section-lead">Add only credentials you actually hold. Placeholder cards are provided so the layout is ready to edit.</p>
+        </header>
+
+        <div class="certs-grid">
+          <article class="glass-card cert-card is-placeholder reveal">
+            <p class="cert-label">Add certification</p>
+            <h3>[Certification Title]</h3>
+            <p class="cert-meta">[Issuing Organization] · [Year]</p>
+            <p class="cert-id">Credential ID: [Optional]</p>
+          </article>
+          <article class="glass-card cert-card is-placeholder reveal">
+            <p class="cert-label">Add certification</p>
+            <h3>[Certification Title]</h3>
+            <p class="cert-meta">[Issuing Organization] · [Year]</p>
+            <p class="cert-id">Credential ID: [Optional]</p>
+          </article>
+          <article class="glass-card cert-card is-placeholder reveal">
+            <p class="cert-label">Add certification</p>
+            <h3>[Certification Title]</h3>
+            <p class="cert-meta">[Issuing Organization] · [Year]</p>
+            <p class="cert-id">Credential ID: [Optional]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT — EDIT: social URLs, email, form destination
+         ============================================================ -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-layout">
+        <header class="section-head reveal">
+          <p class="section-kicker">08 — Contact</p>
+          <h2>Let's Build Something Great</h2>
+          <p class="section-lead">Have a technology, data, architecture, or infrastructure challenge? Let's connect.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" required placeholder="How can I help?">
+              <p class="field-error" data-error-for="subject"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Share a brief outline of the challenge."></textarea>
+              <p class="field-error" data-error-for="message"></p>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <a class="btn btn-outline" href="assets/resume/Aftab_Maner_Resume.pdf" download>Download Resume</a>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-aside reveal">
+            <article class="glass-card contact-card">
+              <h3>Direct channels</h3>
+              <ul class="social-list">
+                <!-- EDIT these three href values -->
+                <li>
+                  <a href="https://www.linkedin.com/in/your-profile" rel="noopener noreferrer" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 10v7M7 7.2v.02M12.5 17v-4.2a2.3 2.3 0 1 1 4.6 0V17M4.5 5h15A1.5 1.5 0 0 1 21 6.5v11A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5v-11A1.5 1.5 0 0 1 4.5 5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a href="https://github.com/your-username" rel="noopener noreferrer" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2m12 4v-3.4a3 3 0 0 0-.8-2.3c2.8-.3 5.8-1.4 5.8-6A4.6 4.6 0 0 0 18 6.2 4.3 4.3 0 0 0 17.9 3S16.7 2.7 14 4.6a12 12 0 0 0-6 0C5.3 2.7 4.1 3 4.1 3A4.3 4.3 0 0 0 4 6.2 4.6 4.6 0 0 0 2.8 9.3c0 4.6 3 5.7 5.8 6A3 3 0 0 0 7.8 17.6V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    GitHub
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:your.email@example.com">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16v10H4V7Zm0 0 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    Email
+                  </a>
+                </li>
+              </ul>
+            </article>
+            <article class="glass-card stats-card">
+              <div>
+                <strong data-counter="5" data-suffix="+">0+</strong>
+                <span>Years experience</span>
+              </div>
+              <div>
+                <strong data-counter="6">0</strong>
+                <span>Practice areas</span>
+              </div>
+              <div>
+                <strong data-counter="10">0</strong>
+                <span>Architecture nodes</span>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Galib Kalal. All Rights Reserved.</p>
+      <p class="footer-tag">Solution Architecture • SQL Server • Business Intelligence • Power BI • Integration • Infrastructure</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="back-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 14l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
